@@ -23,6 +23,8 @@ public class UsersTest {
 		response.then()
 		.log()
 		.all();
+		
+		System.out.println("pavan is a devotte of hanuman");
 		test.info("Request sent to get all products");
         test.info("Response Body: " + response.asString());
 		Assert.assertEquals(response.getStatusCode(),200);
