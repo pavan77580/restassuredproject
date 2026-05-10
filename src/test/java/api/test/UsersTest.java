@@ -24,7 +24,7 @@ public class UsersTest {
 		.log()
 		.all();
 		
-		System.out.println("pavan is a devotte of hanuman");
+		System.out.println("pavan is a devotte");
 		test.info("Request sent to get all products");
         test.info("Response Body: " + response.asString());
 		Assert.assertEquals(response.getStatusCode(),200);
